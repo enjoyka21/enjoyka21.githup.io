@@ -1,0 +1,229 @@
+
+* ,html {
+    box-sizing: border-box;
+}
+body{
+    background: rgb(255, 255, 255);
+    padding: 40px;
+    border-radius: 15px;
+}
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+
+
+/* Шапка*/
+.logo{
+    width:280px ;
+    height: 60px;
+  
+ 
+}
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(0, 123, 255);
+    color: white;
+    border-radius: 20px;
+
+}
+
+img {
+    width: 70px;
+    height: 70px;
+
+}
+
+h1 {
+    
+    font-size: 24px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+
+
+a {
+    text-decoration: none;
+   
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item1{
+    display: flex;
+    gap: 150px;
+    padding: 10px;
+    justify-content: center;
+    
+}
+.cont{
+    background-color: aliceblue;
+    padding: 2px 9px 2px 9px;
+    border-radius: 4px;
+}
+
+/* Контент1*/
+.flex-container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 200px;
+    position: relative;
+    width: 100%;
+    height: 10vh;
+    overflow: hidden;
+}
+
+.hh1 {
+    text-align: center;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+.p1 {
+    padding: 50px 50px 50px 50px;
+    
+   
+    text-align: center;
+    background-color: rgb(0, 123, 255);
+    font-size: x-large;
+    color: aliceblue;
+    border-radius: 20px;
+}
+
+hr {
+    width: 100%;
+    height: 2px;
+}
+
+/* шар*/
+
+
+.flying-circle {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: rgb(255, 0, 191);
+    border-radius: 100%;
+    animation: flyAround 50s linear infinite;
+
+}
+
+@keyframes flyAround {
+    0% {
+        top: 0;
+        left: 0px;
+    }
+    
+     20% {
+        left: 100px;
+        top: 370px;
+    }
+     30% {
+       
+        left: 250px;
+        top: 0;
+    }
+    40%{
+        left: 400px;
+        top: 370px;
+    }
+     50%{
+        left: 550px;
+        top: 0px;
+    }
+     60%{
+        left: 700px;
+        top: 370px;
+    }
+     70%{
+        left: 850px;
+        top: 0px;
+    }
+     80%{
+        left: 1000px;
+        top: 370px;
+    }
+     90%{
+        left: 1150px;
+        top: 0px;
+    }
+     100%{
+        left: 1350px;
+        top: 370px;
+    }
+     110%{
+        left: 1500px;
+        top: 0px;
+    }
+
+}
+
+/*  Контект 2*/
+.p2 {
+    padding-top: 10px;
+    text-align: center;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.project {
+    background: rgb(0, 123, 255);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.veb {
+    width: 190px;
+    height: 170px;
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* Контакты*/
+.flex-container3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 40px;
+}
+
+.flex-item4 {
+    display: flex;
+    gap: 30px;
+}
+
+.item3 {
+    margin-right: 100px;
+}
+.svg{
+    width: 50px ;
+    height: 50px;
+}
+
+.news article h2 {
+  font-size: 50px;
+  color: blueviolet;
+}
+.stories article h2{
+    font-size: 36px;
+    color: brown;
+
+}
